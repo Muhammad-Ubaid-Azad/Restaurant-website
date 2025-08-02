@@ -1,0 +1,69 @@
+body {
+  margin: 0;
+}
+header {
+  background-image: url(blue-brush-stroke-frame.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  padding: 0px 300px;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+}
+.nav {
+  padding: 20px 0px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 30px;
+}
+.logo {
+  color: brown;
+}
+
+.second-nav a {
+  background-color: rgb(3, 114, 158);
+  width: 100%;
+  padding: 10px 10px;
+}
+
+.active {
+  background-color: white !important;
+  color: rgb(3, 114, 158);
+}
+.highlight {
+  background-color: teal !important;
+}
+.content {
+  margin-top: 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.content h1 {
+  background-color: rgb(3, 114, 158);
+  font-size: 40px;
+  color: white;
+  padding: 16px;
+  display: inline-block;
+}
+
+.white-link {
+  background-color: white;
+  color: rgb(3, 114, 158);
+  padding: 16px;
+  font-size: 30px;
+}
+
+.teal-link {
+  background-color: teal;
+  color: white;
+  padding: 16px;
+  font-size: 30px;
+}
